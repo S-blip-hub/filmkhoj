@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FilmKhoj: find a film by its story</title>
+<meta name="description" content="A movie streaming platform you can search by title, by typo or by what happens in the story.">
+<meta name="theme-color" content="#0f2a2c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f2a2c'/%3E%3Ccircle cx='14' cy='14' r='7' fill='none' stroke='%23f5ab2e' stroke-width='3.5'/%3E%3Cpath d='M19.5 19.5 26 26' stroke='%23f5ab2e' stroke-width='3.5' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="brand" href="#/">FilmKhoj</a>
+  <nav aria-label="Main"><a href="#/">Browse</a><a href="#/list">My list</a><a href="#/plans">Plans</a></nav>
+  <button class="ghost" id="account" type="button">Sign in</button>
+</header>
+<main id="main" tabindex="-1">
+  <section class="find" id="find">
+    <h1>What happens in the film?</h1>
+    <form id="form" role="search" autocomplete="off">
+      <label class="hidden" for="q">Search by title, actor or story</label>
+      <input id="q" type="search" enterkeyhint="search" placeholder="A title, an actor, or the story as you remember it" role="combobox" aria-expanded="false" aria-controls="suggest" aria-autocomplete="list" maxlength="300">
+      <button type="submit">Search</button>
+      <ul id="suggest" role="listbox" aria-label="Suggestions" hidden></ul>
+    </form>
+    <p class="tries">Try <button type="button">robot left alone cleaning earth</button> <button type="button">Godfahter</button> <button type="button">a man relives the same day over and over</button> <button type="button">leonardo dicapro</button></p>
+    <div id="loading" class="loading" hidden><progress id="progress" max="100" value="0"></progress><span id="loadtext"></span></div>
+  </section>
+  <section id="view" aria-live="polite"></section>
+</main>
+<footer><p>Film descriptions come from Wikipedia (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). The five films that play here are open movies from the Blender Foundation. Plans run in test mode, so no money ever moves. <a href="https://github.com/S-blip-hub/filmkhoj">Code and test results</a></p></footer>
+<dialog id="film" aria-labelledby="film-title"></dialog>
+<dialog id="ask" aria-labelledby="ask-title"></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
