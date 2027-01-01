@@ -8,7 +8,7 @@ A movie streaming platform where you can find a film by its title, by a misspelt
 
 ## Where it comes from
 
-In Open Soft 2023-24, IIT Kharagpur's inter-hall software event, the problem was a movie streaming platform with autocomplete, fuzzy search, semantic search, sign-in and paid plans. I took part as one of RP Hall's 21-member team. This repository is my own rebuild of that problem, made in December 2026. It is not the team's competition code.
+The problem comes from Open Soft 2023-24, IIT Kharagpur's inter-hall software event: a movie streaming platform with autocomplete, fuzzy search, semantic search, sign-in and paid plans. This is my own version, built in December 2026. It is not any hall's competition code.
 
 ## How well it finds films
 
